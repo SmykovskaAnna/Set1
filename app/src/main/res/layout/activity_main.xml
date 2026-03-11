@@ -7,20 +7,27 @@
     android:gravity="center_horizontal">
 
     <EditText
-        android:id="@+id/editTextName"
+        android:id="@+id/editGuess"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Your name"
-        android:textSize="20sp"
+        android:hint="Enter number 1..10"
+        android:inputType="number"
         android:layout_marginBottom="15dp"/>
 
     <Button
-        android:id="@+id/buttonWitaj"
+        android:id="@+id/buttonGuess"
         android:layout_width="200dp"
         android:layout_height="wrap_content"
-        android:text="Witaj"
-        android:textSize="18sp"
+        android:text="Guess"
         android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/textViewAttempt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Now attempt: "
+        android:textSize="20sp"
+        android:layout_marginBottom="15dp"/>
 
     <TextView
         android:id="@+id/textViewResult"
