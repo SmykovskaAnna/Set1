@@ -75,14 +75,12 @@ public class MainActivity extends AppCompatActivity {
         }
         else {
             if (attempts == 2) {
-                textViewResult.setText("Correct - achieved on the 2nd attempt");
-                buttonGuess.setEnabled(false); // game over
-                return;
+                textViewResult.setText("Correct - achieved on the 2nd attempt. Game over!");
             } else {
                 textViewResult.setText("Correct, but not on the 2nd attempt. Try again.");
-                startNewGame();
-                return;
             }
+            startNewGame();
+            return;
         }
 
         textViewAttempt.setText("Attempt: " + attempts);
